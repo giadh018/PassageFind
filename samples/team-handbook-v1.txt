@@ -1,0 +1,11 @@
+TEAM HANDBOOK
+Demonstration document only. These are fictional policies, not legal or employment advice.
+
+Annual leave
+Employees should submit an annual leave request to their manager at least 14 days in advance. The manager approves or declines the request in the HR portal. Confirm approval before booking travel.
+
+Expenses
+Meals during approved business travel can be reimbursed up to 80 euros per day. Keep itemised receipts and submit them through the finance portal within 30 days of the trip.
+
+Technical support
+Report account access problems to the internal help desk. Include the service name and a description of the error, but never send passwords or API keys.

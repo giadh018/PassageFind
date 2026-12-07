@@ -1,0 +1,8 @@
+ENGINEERING NOTES
+Fictional onboarding notes for the PassageFind demonstration.
+
+Releases
+All changes require a pull request and a passing test suite. A teammate reviews the code before merging. Deployments use the staging environment first.
+
+Incidents
+When a production service is unavailable, contact the on-call engineer. Record the observed symptoms, affected service and time of the incident. Avoid collecting sensitive customer data in incident reports.
